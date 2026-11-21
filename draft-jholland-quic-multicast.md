@@ -43,9 +43,6 @@ author:
  -
     ins: K. Rose
     name: Kyle Rose
-    org: Akamai Technologies, Inc.
-    street: 145 Broadway
-    city: Cambridge, MA 02144
     country: United States of America
     email: krose@krose.org
 
@@ -1387,7 +1384,7 @@ Thanks to Louis Navarre on his comments and text contributions to the multipath 
 
 Thanks to Johannes Cram for his work on the picoquic reference implementation and helpful feedback.
 
-Thanks to Martin Duke, Sam Hurst, Kyle Rose, Michael Welzl and Momoka Yamamoto for their helpful reviews and comments.
+Thanks to Martin Duke, Sam Hurst, Michael Welzl and Momoka Yamamoto for their helpful reviews and comments.
 
 This work has been supported by the Federal Ministry of Research, Technology and Space of Germany in the programme of “StartUpConnect”  Project QUICast, project identification number 16KIS2650 and programme “Souverän. Digital. Vernetzt.” Joint project 6G-RIC, project identification number (PIN): FKZ 16KISK030
 
