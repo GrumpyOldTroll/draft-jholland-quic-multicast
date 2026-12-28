@@ -5,11 +5,11 @@
 QUIC Working Group                                            J. Holland
 Internet-Draft                                 Akamai Technologies, Inc.
 Intended status: Experimental                                  L. Pardue
-Expires: 25 May 2027                                                    
+Expires: 1 July 2027                                                    
                                                                M. Franke
                                                                TU Berlin
                                                                  K. Rose
-                                                        21 November 2026
+                                                        28 December 2026
 
 
                       Multicast Extension for QUIC
@@ -55,7 +55,7 @@ Status of This Memo
    time.  It is inappropriate to use Internet-Drafts as reference
    material or to cite them other than as "work in progress."
 
-   This Internet-Draft will expire on 25 May 2027.
+   This Internet-Draft will expire on 1 July 2027.
 
 Copyright Notice
 
